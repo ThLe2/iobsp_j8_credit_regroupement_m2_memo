@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les crédits aux professionnels</title>
+<style>
+:root{--prune:#8C1E70;--prune-fonce:#5E1349;--prune-clair:#F4E6EE;--accent:#C77BAA;
+ --vert:#283C28;--gris:#3C3C3C;--gris-moyen:#8A7A85;--filet:#E8DCE5;--creme:#FAF6F8;
+ --ok:#2F7A4F;--ko:#B23B3B;--amb:#B5852A;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--gris);
+ font-family:"Nunito","Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.62}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px 60px}
+header.bandeau{background:var(--prune-fonce);color:#fff;padding:18px 0;border-bottom:4px solid var(--accent)}
+header.bandeau .wrap{padding-bottom:0}
+.chapitre{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#EAD3E3}
+.chapitre span{color:var(--accent);margin:0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.25;margin:8px 0 4px;color:#fff}
+.sous{color:#EAD3E3;font-size:14.5px;margin:0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--prune-fonce);
+ margin:34px 0 0;padding-bottom:8px;border-bottom:2px solid var(--filet)}
+h2 .num{color:var(--accent);margin-right:8px}
+h3{font-size:15px;color:var(--vert);margin:20px 0 8px;letter-spacing:.02em}
+.carte{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:20px 22px;margin:18px 0;
+ box-shadow:0 1px 2px rgba(94,19,73,.05)}
+.enc{background:var(--prune-clair);border-left:5px solid var(--prune);padding:14px 18px;
+ border-radius:0 8px 8px 0;margin:18px 0;font-size:15.2px}
+.enc .t{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
+ font-weight:800;color:var(--prune-fonce);margin-bottom:6px}
+.enc.al{background:#FBF4F4;border-left-color:var(--ko)}.enc.al .t{color:var(--ko)}
+.enc.ci{background:#FCF8F0;border-left-color:var(--amb)}.enc.ci .t{color:#8A6418}
+.situ{background:#FCF9FB;border:1px dashed var(--filet);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:15.2px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}
+.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:7px;font-size:14.5px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.quad>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:12px 13px;font-size:13.6px}
+.quad .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13px;
+ text-transform:uppercase;letter-spacing:.04em}
+.tri .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;
+ text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.8px;background:#fff}
+th,td{border:1px solid var(--filet);padding:9px 12px;text-align:left}
+thead th{background:var(--prune-clair);color:var(--prune-fonce);font-size:13.5px}
+tbody th{font-weight:600;color:var(--gris)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td,tr.tot th{background:#FBF3F8;font-weight:800;color:var(--prune-fonce)}
+.dl{display:inline-flex;align-items:center;gap:9px;background:var(--prune);color:#fff;text-decoration:none;
+ padding:11px 20px;border-radius:8px;font-weight:700;font-size:15px;margin:20px 0 4px}
+.dl:hover{background:var(--prune-fonce)}
+ol.q{padding-left:0;list-style:none;counter-reset:q}
+ol.q>li{margin:16px 0;padding-left:38px;position:relative}
+ol.q>li::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:1px;
+ width:26px;height:26px;border-radius:50%;background:var(--prune-clair);color:var(--prune-fonce);
+ font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+b,strong{color:var(--vert)}
+footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 18px 12px;
+ border-top:1px solid var(--filet);margin-top:44px}
+@media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
+@media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.enc.ex{background:#F1F8F3;border-left-color:#2F7A4F}.enc.ex .t{color:#2F7A4F}
+.enc p,.situ p{margin:6px 0}.situ .t{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;font-weight:800;color:var(--vert);margin-bottom:6px}
+p.src,.src{font-size:13px;color:var(--gris-moyen)}
+h3{font-family:Georgia,"Times New Roman",serif;font-size:17px;color:var(--prune-fonce);margin:26px 0 8px}
+</style></head>
+<body>
+<header class="bandeau"><div class="wrap">
+ <div class="chapitre">IOBSP Niveau 2 · Journée 8 <span>/</span> Connaissances du crédit et regroupement — Module 2</div><h1>Les crédits aux professionnels</h1><p class="sous">Fiche mémo — Financer l'attente ou financer ce qui dure</p>
+</div></header>
+<div class="wrap">
+<a class="dl" href="J8_M2_Fiche_memo.pdf" download>⬇ Télécharger la fiche mémo (PDF)</a>
+
+<h2><span class="num">1 ·</span>Une seule question structure tout</h2>
+<div class="enc al"><span class="t">PAS DE COMPTABILITÉ — UNE QUESTION</span><p><b>« L'ARGENT VA-T-IL REVENIR TOUT SEUL, ET QUAND ? »</b> Si <b>oui</b>, à court terme → <b>financer l'attente</b>. Si <b>non</b> → <b>financer ce qui dure</b>.</p></div>
+<div class="duo"><div><div class="h">Financer l'attente</div><b>Découvert professionnel</b> : un décalage court entre encaissements et décaissements<br><b>Escompte</b> : une créance à terme, un besoin d'être payé maintenant<br><b>Affacturage</b> : cession des créances et de leur recouvrement<br><b>Crédit de campagne</b> : activité saisonnière — acheter en amont, encaisser à la saison</div><div><div class="h">Financer ce qui dure</div><b>Prêt professionnel</b> : un investissement financé sur sa durée d'usage<br><b>Crédit-bail</b> : l'entreprise <b>loue avec option d'achat</b> ; le bien n'entre au bilan qu'à la <b>levée de l'option</b><br><b>Location simple</b> : même logique, <b>sans</b> option d'achat</div></div>
+<p><b>Point commun du financement de l'attente :</b> le professionnel a facturé, ou va facturer — il n'a simplement pas encore encaissé.</p>
+<h2><span class="num">2 ·</span>Ce qui change par rapport aux particuliers</h2>
+<table><thead><tr><th>Point</th><th>Crédit aux particuliers</th><th>Crédit aux professionnels</th></tr></thead><tbody>
+<tr><td><b>Régime protecteur du code de la consommation</b></td><td>Oui</td><td><b>Non</b></td></tr>
+<tr><td><b>Délai de rétractation / de réflexion</b></td><td>Selon le régime (journées 3 et 5)</td><td><b>Aucun</b></td></tr>
+<tr><td><b>Taux à afficher</b></td><td>TAEG, méthode équivalente</td><td><b>TEG, méthode proportionnelle</b></td></tr>
+<tr><td><b>Ce qui s'analyse</b></td><td>Les revenus du foyer</td><td>La capacité de l'activité à rembourser</td></tr>
+</tbody></table>
+<div class="enc al"><span class="t">L'ERREUR LOURDE</span><p><b>Transposer les délais du crédit aux particuliers à un prêt professionnel.</b> C'est donner au client une information fausse sur ses droits.</p></div>
+<h2><span class="num">3 ·</span>La caution personnelle du dirigeant</h2>
+<div class="enc ci"><span class="t">UNE GARANTIE TRÈS FRÉQUENTE</span><p>Elle fait <b>sortir l'engagement du patrimoine de l'entreprise</b> pour <b>entrer dans celui du dirigeant</b>, à titre personnel. C'est un <b>cautionnement</b> (journée 6) : montant garanti, durée, caractère solidaire à vérifier. <i>Ne pas l'écarter — c'est souvent la condition de l'octroi — mais s'assurer que le dirigeant l'accepte en connaissance de cause.</i></p></div>
+<div class="enc"><span class="t">SAVOIR PASSER LA MAIN</span><p>Le financement professionnel suppose une analyse que l'intermédiaire ne conduit pas nécessairement. <b>Orienter vaut mieux que mal instruire.</b></p></div>
+<p class="src"><b>Sources vérifiées le 15 décembre 2026.</b> Code de la consommation, art. L. 312-1 et s. (champ du crédit à la consommation, limité aux consommateurs), R. 314-2 (TEG, méthode proportionnelle). Code civil, art. 2288 et s. (cautionnement, journée 6). <i>Exemples et montants de démonstration fictifs.</i></p>
+</div>
+<footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
+</body></html>
